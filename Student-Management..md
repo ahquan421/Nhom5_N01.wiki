@@ -8,6 +8,4 @@ Block / Methods e.g CRUD
 ### Read Student
 ### Update Student
 ### Delete Student
-### User
-#### Role
 ## Detail Diagram of Project
