@@ -1,4 +1,4 @@
-# Group 5 - k17 N01
+# Group 5 - k17 N01: Quản lý học sinh
 Thành viên:
 1. Nguyễn Thị Thùy Linh - ID: 23010633
 2. Nguyễn Anh Quân - ID: 23010375
